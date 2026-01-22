@@ -1,0 +1,6 @@
+1. Name: Nwosu Tehila
+2. Matric Number: 22cg031892
+3. Machine Learning Algorithm Used: Random Forest
+4. Model persistence method used (e.g., Joblib / Pickle): Joblib
+5. Live URL of the hosted application: https://vercel.com/oseaghes-projects/house-prediction
+6. GitHub repository link: https://github.com/TehilaNwosu/houseprediction
